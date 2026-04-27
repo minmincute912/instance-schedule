@@ -1,0 +1,13 @@
+- day: ["15/03/2026", "16/03/2026"]
+  action: "start"
+  hour: "06"
+  minute: "30"
+  resources: ["ec2", "rds"]
+  override_holiday: false
+
+- day: ["15/03/2026", "16/03/2026"]
+  action: "stop"
+  hour: "22"
+  minute: "00"
+  resources: ["ec2", "rds"]
+  override_holiday: false
